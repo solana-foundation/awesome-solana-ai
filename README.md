@@ -143,6 +143,8 @@ AI-enhanced development tools for the Solana ecosystem.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
 
+- [Sage AI x402 Gateway & MCP](https://sagex402.xyz) - Pay-per-call HTTP x402 API gateway and Streamable-HTTP Remote MCP server settling natively in Solana USDC with Jupiter swap quotes, Solana token-guard risk audits, wallet portfolio valuation, and frontier LLM passthrough endpoints. ([GitHub](https://github.com/mazhic87/sage-x402-mcp-tools))
+
 ## Learning Resources
 
 Educational resources combining AI and Solana development.
