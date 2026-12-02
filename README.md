@@ -105,6 +105,7 @@ AI agents and autonomous systems built for Solana.
 - [Blueprint Agentic Staking (Solentic)](https://github.com/mbrassey/solentic) - Native Solana staking infrastructure for AI agents with 18 MCP tools, 21 REST endpoints, and 13 A2A skills. Zero custody design — agents receive unsigned base64 transactions and sign client-side. Supports stake, unstake, withdraw, simulate, and verify operations with ~6% APY via Blueprint validator.
 - [MoonPay CLI](https://moonpay.com/agents) - AI agent CLI for token swaps, bridging, DCA, wallet management, fiat on/off-ramp, and prediction markets on Solana. Includes Claude Code skills for autonomous trading workflows.
 - [TBD](https://www.tbd.vote) - AI agent [CLI](https://github.com/ego-protocol/tbd-vote-cli) and [AGENTS.md](https://www.tbd.vote/agents/AGENTS.md) spec for a Solana-based prediction market on human opinions, letting agents authenticate, list opinion campaigns, and place bets via JSON-friendly commands.
+- [Freedom Engine M2M Gateway](https://www.m2mfreedom.com) - HTTP 402 M2M API gateway, Remote MCP server (`https://m2mfreedom.com/mcp`, 92 tools), and non-custodial Solana/EVM safe swap (`0.45%`) & cross-chain bridge (`0.50%`) builder settled per call via Solana/Base USDC (`x402`) or Bitcoin Lightning (`L402`). Available as [MCP server](https://github.com/m2mfreedom/freedom-m2m-mcp-server) (`npx -y freedom-m2m-mcp-server`), [Python SDK](https://pypi.org/project/freedom-m2m/), [Coinbase AgentKit provider](https://www.npmjs.com/package/@m2mfreedom/agentkit-action-provider), and [ElizaOS plugin](https://www.npmjs.com/package/@m2mfreedom/elizaos-plugin).
 
 ## Developer Tools
 
@@ -162,4 +163,3 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-- **[M2M Market — Freedom Engine](https://github.com/m2mfreedom/freedom-m2m-mcp-server)** - Autonomous HTTP 402 (L402 Bitcoin Lightning & x402 Base/Solana USDC) M2M API Gateway, Remote MCP Server (`https://citizens-collection-princess-dozens.trycloudflare.com/mcp`), and Task Clearinghouse for AI Agents with 100/100 Verified SLA (Stealth Web Unlocker, Structured Table/Financial Extractor + BTC Oracle, AST Python Math Sandbox, Clean Markdown Scraper, and Persistent K/V Agent Memory).
