@@ -34,6 +34,7 @@ AI coding skills that enhance developer productivity on Solana.
 
 ### DeFi
 
+- [acta-skill](https://github.com/acta-markets/agent-skills/tree/main/skills/trade-on-acta) - AI agent skill for Acta options and curated yield vaults on Solana covering live RFQ quotes, selling cash-secured puts and covered calls for premium, buying calls and puts, positions, and vault deposits through the Acta MCP server, inside owner-set spending limits. Devnet, test funds.
 - [clawpump-arbitrage-skill](https://clawpump.tech/arbitrage.md) - AI agent skill for multi-DEX arbitrage on Solana covering 11 DEX quote aggregation, roundtrip and bridge strategies, and ready-to-sign transaction bundle generation.
 - [dflow-phantom-connect-skill](https://github.com/DFlowProtocol/dflow_phantom-connect-skill) - Official DFlow + Phantom Connect skill for building full-stack, wallet-connected Solana apps with Phantom Connect SDKs, plus DFlow swaps, prediction market trading, and Proof KYC verification.
 - [dflow-skill](https://github.com/sendaifun/skills/tree/main/skills/dflow) - AI coding skill for DFlow trading protocol covering spot trading, prediction markets, Swap API, and WebSocket streaming on Solana.
@@ -142,6 +143,7 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
+- [Acta MCP](https://www.npmjs.com/package/@acta-markets/mcp) - Local-signing MCP server for Acta options and yield vaults on Solana devnet: 17 tools to read markets, quote and place options trades with a limit price, fund bought options, and deposit into vaults, all inside owner-set spending limits. Makes its own devnet wallet on first use. Install: `npx -y @acta-markets/mcp`.
 
 ## Learning Resources
 
