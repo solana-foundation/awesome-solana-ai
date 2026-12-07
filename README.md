@@ -65,6 +65,7 @@ AI coding skills that enhance developer productivity on Solana.
 - [alchemy-api](https://github.com/alchemyplatform/skills/tree/main/skills/alchemy-api) - Official Alchemy skill for Solana RPC, DAS, Yellowstone gRPC, token prices, NFT data, and multi-chain blockchain development using an Alchemy API key.
 - [arcium-skill](https://github.com/arcium-hq/agent-skills/tree/main/skills/arcium) - AI coding skill for Arcium covering computation on encrypted data on Solana — dark pools, sealed-bid auctions, encrypted voting, and confidential DeFi.
 - [coingecko-skill](https://github.com/sendaifun/skills/tree/main/skills/coingecko) - AI coding skill for CoinGecko Solana API covering token prices, DEX pool data, OHLCV charts, and market analytics.
+- [conyr-skills](https://github.com/conyrAI/conyr-skills) - Agent skills for Conyr's Solana wallet intelligence, behavioral labels, cross-chain identity/KOL attribution, funding provenance, position-level PnL, and token bundle checks (includes a free no-signup token check skill via `conyr-cli`).
 - [debridge-skill](https://github.com/sendaifun/skills/tree/main/skills/debridge) - AI coding skill for deBridge Protocol covering cross-chain bridges, message passing, and token transfers between Solana and EVM chains.
 - [dexpaprika-api](https://github.com/coinpaprika/skills/tree/main/dexpaprika-api) - AI coding skill for DexPaprika API covering DEX pool data, token metadata, OHLCV charts, trade history, and SSE streaming across 36 blockchains including Solana.
 - [helius-skill](https://github.com/helius-labs/core-ai/tree/main/helius-skills/helius) - Official Helius development skill covering transaction sending (Sender), asset/NFT queries (DAS API), real-time streaming (WebSockets, LaserStream), event pipelines (webhooks), priority fees, wallet analysis, and agent onboarding.
@@ -142,6 +143,8 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
+- [Conyr MCP Server](https://conyr.ai/docs/agents/mcp) - Hosted Streamable HTTP MCP server (`https://mcp.conyr.ai/mcp`, 50 tools) exposing Solana behavioral wallet labels, cross-chain identity/KOL attribution, multi-hop funding provenance, position-level FIFO PnL, and coordinated-cluster intelligence across 27 trading programs.
+- [conyr-cli](https://github.com/conyrAI/conyr-cli) - Zero-dependency CLI ([npm](https://www.npmjs.com/package/conyr-cli), `npx -y conyr-cli`) for Solana token bundle and buyer-quality checks out of the box or querying any Conyr REST endpoint as JSON for agents.
 
 ## Learning Resources
 
