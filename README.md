@@ -143,6 +143,8 @@ AI-enhanced development tools for the Solana ecosystem.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
 
+- [Web3Guard Pro MCP](https://github.com/e2289450629/web3guard-mcp) - Deterministic Solana SPL & Token-2022 TLV security MCP server (`npx -y web3guard-mcp` & Remote Streamable HTTP `https://guard.dovafy.com/mcp`) + [free zero-RPC phishing URL checker](https://guard.dovafy.com/url-checker): hidden transfer fees, Permanent Delegate, owner-aggregated holder concentration, Jupiter round-trip checks, and 6-chain EVM firewall.
+
 ## Learning Resources
 
 Educational resources combining AI and Solana development.
