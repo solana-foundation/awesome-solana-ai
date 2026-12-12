@@ -83,7 +83,6 @@ AI coding skills that enhance developer productivity on Solana.
 ### Mobile & Seeker
 
 - [seeker-skills](https://github.com/Sarthib7/seeker-skills) - End-to-end skills for building a Seeker dApp: scaffold + Android toolchain, UX conventions (one-tap approval, haptics, AMOLED, 120 Hz), USDC/SOL payments via MWA, Seed Vault for wallet developers, and dApp Store APK signing + publishing via `@solana-mobile/dapp-store-cli`.
-- [SeekerPulse](https://github.com/driftwork-dev/seeker-pulse) - Mobile-first Solana Seeker PWA and Capacitor Android companion for long-tail pool discovery, pre-swap safety scanning, and SPL/Token-2022 portfolio audits.
 - [solana-mobile-dev-skill](https://github.com/solana-mobile/solana-mobile-dev-skill) - Official Solana Mobile skills covering Mobile Wallet Adapter (setup, connection, transactions), `.skr` domain resolution, and Seeker Genesis Token verification for React Native Expo apps.
 
 ## AI Agents
