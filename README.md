@@ -143,6 +143,9 @@ AI-enhanced development tools for the Solana ecosystem.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
 
+- [Holosol x402 SuperRPC](https://holosol.xyz) - Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway paid per call via x402 v2 with Streamable HTTP MCP (`xyz.holosol/superrpc`) and live A2A agent card.
+- [FTL (Powered by Holosol)](https://ftl.holosol.xyz) - Real-time 37-DEX Solana LP firehose, greedy on-chain IDL/program researcher API, and zero-custody atomic `lp-zap` v4 transaction composer running on Holosol RPC.
+
 ## Learning Resources
 
 Educational resources combining AI and Solana development.
