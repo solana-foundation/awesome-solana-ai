@@ -142,6 +142,7 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
+- [Oh My Sol (OMS)](https://barestate.xyz/oh-my-sol) - Open-source (MIT) terminal coding agent for Solana development that runs the model you already use (Claude, Codex, or API keys) with built-in Solana references, error decoding, toolchain checks, per-task Git worktrees, and a local Surfpool chain that only closes tasks when requirements pass; [Barestate benchmarks](https://barestate.xyz/docs/benchmarks/overview) report 92 of 96 fresh-task passes (96%) versus Codex CLI's 73 of 96 (76%) on GPT-6.1 Sol, 42% to 62% fewer input tokens per solved task across the four benchmarked models, and mean Solana Bench basic scores of 377.1 for OMS versus 273.2 for Codex CLI.
 
 ## Learning Resources
 
