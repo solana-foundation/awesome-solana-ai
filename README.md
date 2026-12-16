@@ -142,6 +142,7 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
+- [Exit Reality](https://github.com/5xbb/exitreality-mcp) - MCP server that prices the sell side of a Solana token: it quotes the buy, then the sell of the exact tokens received, reads Token-2022 exit risks, and returns a verdict, round-trip cost and a size sweep; `exit_radar` and `wallet_scan` are free, with a 10-call trial then 0.005 USDC/call over x402 on Solana.
 
 ## Learning Resources
 
