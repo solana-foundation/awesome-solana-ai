@@ -142,7 +142,7 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
-- [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - Hosted read-only MCP server with 18 tools for Solana memecoin data: who the traders behind a token are, a wallet's on-chain trades, launches per launchpad, calls and trending tokens. Works without a key; ships a Claude Code plugin, a Gemini CLI extension and Python and TypeScript examples.
+- [PNL trader kit](https://github.com/0motionguy/pnl-trader-kit) - Hosted read-only MCP server with 18 tools for Solana memecoin data, from the named traders behind a token to a wallet's on-chain trades, calls and trending tokens.
 
 ## Learning Resources
 
