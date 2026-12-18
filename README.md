@@ -106,7 +106,7 @@ AI agents and autonomous systems built for Solana.
 - [MoonPay CLI](https://moonpay.com/agents) - AI agent CLI for token swaps, bridging, DCA, wallet management, fiat on/off-ramp, and prediction markets on Solana. Includes Claude Code skills for autonomous trading workflows.
 - [TBD](https://www.tbd.vote) - AI agent [CLI](https://github.com/ego-protocol/tbd-vote-cli) and [AGENTS.md](https://www.tbd.vote/agents/AGENTS.md) spec for a Solana-based prediction market on human opinions, letting agents authenticate, list opinion campaigns, and place bets via JSON-friendly commands.
 
-- [Solana Intelligence](https://solanaintelligence.pro) - Market research and agent economy platform on Solana featuring live CoinGecko drawdown/RVOL/liquidity signals, read-only Jupiter route previews, an [x402 USDC API](https://solanaintelligence.pro/x402-solana), and an [MCP server](https://github.com/4LFR3Dv1/Solana-Intelligence).
+- [Solana Intelligence](https://solanaintelligence.pro/) - Investigate Solana token price changes with Xenos using drawdown, relative volume and liquidity data through a [hosted MCP server](https://solanaintelligence.pro/solana-mcp) or the [x402 API](https://solanaintelligence.pro/x402-solana).
 
 ## Developer Tools
 
