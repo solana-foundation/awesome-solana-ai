@@ -151,6 +151,7 @@ Educational resources combining AI and Solana development.
   - Tools featured: [Ashborn](https://github.com/AlleyBo55/ashborn) | [Micropay x402 Paywall](https://github.com/AlleyBo55/micropay-solana-x402-paywall)
 
 - [cipher-starter](https://github.com/cryptomotifs/cipher-starter) - 150-page educational playbook documenting an AI-assisted Solana signal engine stack (Kronos, CatBoost, FinBERT2, PyOD, HMM, Kalman, STUMPY, LLM analyst) for solo devs.
+- [Solana x402 Quote Checks](https://github.com/Damfortx/agent-tools-x402/blob/main/skills/extract-html/SKILL.md#inspect-a-solana-x402-offer-without-paying) - Learn how an AI agent can check a Solana USDC offer before signing with nine offline Node.js test cases.
 
 ## Contributing
 
