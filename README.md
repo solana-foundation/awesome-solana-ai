@@ -143,6 +143,9 @@ AI-enhanced development tools for the Solana ecosystem.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
 
+- [U10 Aegis Solana Shield](https://pachecoluciano964-lab.github.io/u10-solana-shield/) - Free, non-custodial <1s Solana and Pump.fun anti-rug risk scanner with machine-readable `llms.txt` and live hourly JSON toxic-pool feeds (`@u10_shield_bot`).
+
+
 ## Learning Resources
 
 Educational resources combining AI and Solana development.
