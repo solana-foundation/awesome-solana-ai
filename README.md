@@ -143,6 +143,8 @@ AI-enhanced development tools for the Solana ecosystem.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
 
+- [LanovaCrypto](https://lanovacrypto.com) - Remote MCP server for read-only crypto token safety verdicts, rug-pull checks, and Solana and Ethereum scans. Eight tools, no authentication required.
+
 ## Learning Resources
 
 Educational resources combining AI and Solana development.
