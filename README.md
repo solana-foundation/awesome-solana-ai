@@ -142,6 +142,7 @@ AI-enhanced development tools for the Solana ecosystem.
 - [Envio Docs MCP](https://docs.envio.dev/docs/HyperIndex/mcp-server) - Remote MCP server that lets AI coding assistants search and read Envio's HyperIndex docs, including indexing Solana programs.
 
 - [trade-router-mcp](https://www.npmjs.com/package/@traderouter/trade-router-mcp) - Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools: swap, limit, trailing, TWAP, DCA, and combo orders (limit+trailing+TWAP) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected, Ed25519 server-message verification, `TRADEROUTER_DRY_RUN` for safe testing. Install: `npx -y @traderouter/trade-router-mcp`.
+- [inference.watch](https://inference.watch) - Open-source decentralized AI observatory tracking Solana compute and x402 inference networks (Nosana, io.net, SolRouter, Metaplex x402) alongside 130+ networks ([MIT adapters](https://github.com/theYahia/inferencewatch-adapters)), plus a zero-KYC OpenAI/Anthropic meta-router accepting SOL via NEAR Intents and Base USDC x402 with Ed25519 receipts.
 
 ## Learning Resources
 
